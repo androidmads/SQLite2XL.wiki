@@ -1,1 +1,1 @@
-Library wrapped by _**Mushtaq.M.A/Androidmads **_
+Library wrapped by **Mushtaq.M.A/Androidmads**
