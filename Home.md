@@ -1,7 +1,7 @@
 # **SQLite2XL**
 Welcome to the SQLite2XL wiki!
 
-This is a Light weight library to Convert Excel.
+This is a Light weight library to Convert Excel and Vice-Versa.
 ### Features:
 1. Export SQLite Database as Excel to user Specified Path.
 2. Export Blob stored in SQLite Database into Image in Excel.
